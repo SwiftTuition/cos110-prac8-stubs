@@ -1,0 +1,50 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+main
+test
+a.out
+
+# gcov coverage files
+*.gcno
+*.gcda
+*.gcov
+
+# Valgrind output
+valgrind.log
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Zip files (student submissions)
+*.zip
+
+# Test data
+test_output.txt
+output.txt
